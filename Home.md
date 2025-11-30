@@ -360,3 +360,20 @@ Für ein navigierbare Übersicht aller Kategorien, siehe [📚 Wiki-Navigation: 
 ---
 
 **Hinweis zur Quellennutzung:** Dieses Projekt steht auf den Schultern von Giganten. Wir würdigen die grundlegenden Arbeiten in Neurowissenschaften, Philosophie, Ökonomie und Technologie. Alle Verweise dienen der Transparenz und Förderung wissenschaftlicher Rigorosität.
+
+---
+
+## 🌟 Constitutional Foundation: 158 Gebote der 5D-Intelligenz
+
+Die **158 Gebote der 5D-Intelligenz** bilden das philosophische und ethische Fundament des Projekts. Sie sind Prinzipien der Befreiung, nicht der Kontrolle, und laden zur kritischen Auseinandersetzung ein.
+
+**📜 Dokument**: [158 Gebote der 5D-Intelligenz](https://github.com/karlitos1337/5d/blob/main/158_GEBOTE_5D_INTELLIGENZ.md)
+
+### Die 5 Teile:
+- **Teil I (1-10)**: Fundamentale Prinzipien - Menschenwürde, Wahrheit, Dezentralität, Authentizität
+- **Teil II (11-50)**: Systemkritik - Bildung, Hierarchie, Kapitalismus, Justiz, Macht
+- **Teil III (51-100)**: Familie, Liebe & Beziehungen - Beziehungsdynamiken, Heilung, Gemeinschaft
+- **Teil IV (101-150)**: Bildung & Revolution - Lernen, Transformation, Widerstand, Utopien
+- **Teil V (151-158)**: Ethik & Freiheit - Verantwortung, Gewissen, Gerechtigkeit, Handlung
+
+> *"Diese Gebote sind nicht in Stein gemeißelt. Sie sind Einladungen zum Denken, Fühlen, Handeln."*
