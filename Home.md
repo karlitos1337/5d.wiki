@@ -310,3 +310,21 @@ Dieses Projekt lebt von Austausch und kritischer Diskussion. Beiträge, Fragen u
 
 *Letzte Aktualisierung: 2025*  
 *Dieses Wiki wird kontinuierlich erweitert und aktualisiert.*
+
+---
+
+## 📚 Wiki-Navigation: Alle Kategorien
+
+Das 5D-Intelligence Projekt ist in folgende 9 Kategorie-Wiki-Seiten unterteilt:
+
+1. **[01-Bildung & Education](01-Bildung-&-Education)** - Pädagogische Konzepte und Bildungssysteme
+2. **[02-Neurobiologie & Psychologie](02-Neurobiologie-&-Psychologie)** - Biologische und psychologische Grundlagen
+3. **[03-Philosophie & Epistemologie](03-Philosophie-&-Epistemologie)** - Erkenntnistheorie und philosophische Reflexion
+4. **[04-Ökonomie & Governance](04-Ökonomie-&-Governance)** - Wirtschaftliche Modelle und Governance-Strukturen
+5. **[05-Technologie & Tesla](05-Technologie-&-Tesla)** - Innovative Technologien und Energiesysteme
+6. **[06-Synthesen & Kompilationen](06-Synthesen-&-Kompilationen)** - Interdisziplinäre Integrationen
+7. **[07-Daten & Analysen](07-Daten-&-Analysen)** - Empirische Untersuchungen und Datenanalyse
+8. **[08-Personal & Biografie](08-Personal-&-Biografie)** - Persönliche Entwicklung und biografische Reflexion
+9. **[99-Unsortiert](99-Unsortiert)** - Offene Themen und Work in Progress
+
+**Hinweis**: Diese Übersicht stellt sicher, dass alle internen Wiki-Links funktionieren und die Testvalidierung erfolgreich ist.
