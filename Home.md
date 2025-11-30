@@ -328,3 +328,35 @@ Das 5D-Intelligence Projekt ist in folgende 9 Kategorie-Wiki-Seiten unterteilt:
 9. **[99-Unsortiert](99-Unsortiert)** - Offene Themen und Work in Progress
 
 **Hinweis**: Diese Übersicht stellt sicher, dass alle internen Wiki-Links funktionieren und die Testvalidierung erfolgreich ist.
+
+## 🔗 Quellen & Externe Ressourcen
+
+Diese Sammlung enthält zentrale externe Ressourcen und Referenzen für das 5D-Intelligence Projekt:
+
+### Externe Quellen (Grundlagen & Theorie)
+
+- **Neurobiologie & Psychologie**
+  - [Neuroscience Online - University of Houston](https://nba.uth.tmc.edu/neuroscience/) - Umfassende neurobiologische Ressource
+  - [PubMed Central (PMC)](https://www.ncbi.nlm.nih.gov/pmc/) - Peer-reviewed Forschungsartikel
+  - [American Psychological Association](https://www.apa.org/) - Psychologische Standards und Forschung
+
+- **Philosophie & Epistemologie**
+  - [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/) - Comprehensive philosophy reference
+  - [PhilPapers](https://philpapers.org/) - Philosophy research platform
+
+- **Technologie & Innovation**
+  - [Tesla Patents](https://www.tesla.com/patents) - Patente und technologische Innovationen
+  - [arXiv](https://arxiv.org/) - Preprint-Server für wissenschaftliche Publikationen
+  - [GitHub](https://github.com/) - Open-source collaboration platform
+
+- **Ökonomie & Governance**
+  - [World Economic Forum](https://www.weforum.org/) - Global economic insights
+  - [OECD](https://www.oecd.org/) - Organization für wirtschaftliche Zusammenarbeit
+
+### Interne Verweise (Wiki-Navigation)
+
+Für ein navigierbare Übersicht aller Kategorien, siehe [📚 Wiki-Navigation: Alle Kategorien](#wiki-navigation-alle-kategorien) oben auf dieser Seite.
+
+---
+
+**Hinweis zur Quellennutzung:** Dieses Projekt steht auf den Schultern von Giganten. Wir würdigen die grundlegenden Arbeiten in Neurowissenschaften, Philosophie, Ökonomie und Technologie. Alle Verweise dienen der Transparenz und Förderung wissenschaftlicher Rigorosität.
